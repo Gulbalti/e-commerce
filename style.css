@@ -66,6 +66,41 @@ padding:10px 0xp;
 }
 
 
+/* login form */
+.login-container {
+width:100%;
+max-width:400px;
+height:60vh;
+margin:50px auto;
+padding:30px 20px;
+background:#2178db;
+color:#ffff;
+border-radius:5px;
+}   
+
+form {
+display:flex;
+flex-direction:column;
+gap:10px;
+padding:20px 0px;
+}   
+form input {
+padding:10px;
+border-radius:5px;
+border:none;    
+}   
+form button {
+padding:10px;
+border-radius:5px;
+border:none;   
+color:#ffff;
+background:skyblue;         
+}
+form button:hover {
+background:#fff;
+color:#0000;
+}   
+
 /* media query */
 @media screen and (max-width:768px) {
     .cards {
