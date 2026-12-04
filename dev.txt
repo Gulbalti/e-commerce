@@ -1,0 +1,6 @@
+This branch is feature/login purpose of development :
+Types of pages:
+index.html
+readme.txt
+style.css
+dev.txt
